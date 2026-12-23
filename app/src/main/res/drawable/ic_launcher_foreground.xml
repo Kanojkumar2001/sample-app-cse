@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1E88E5"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0" />
+
+    <!-- Center "K" Monogram -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,38h6v16l14,-16h7.5l-15,16.5L68,70h-7.5L46,54v16h-6V38z" />
+</vector>
